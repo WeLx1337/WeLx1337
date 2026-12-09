@@ -30,6 +30,13 @@ I'm a **Computer Science** student at the **Arab Open University (AOU)** in Jedd
 
 ---
 
+#### 🧭 [AI Life Coach](https://github.com/WeLx1337/ai-life-coach) · [Source Code](https://github.com/WeLx1337/ai-life-coach)
+> *A local-first AI productivity companion for Windows, combining a desktop coaching HUD, focus analytics, optional browser context, and voice interaction.*
+
+- **What it does:** Tracks desktop activity, supports timed focus sessions, and brings daily habits and distraction patterns into a local web dashboard.
+- **Engineering:** Native C# desktop app with Win32 interop, a loopback-only HTTP API, JSONL history, and an optional Chrome/Edge Manifest V3 extension. Uses local Ollama by default, with optional Gemini cloud inference.
+- **Stack:** `C#`, `WinForms`, `.NET Framework 4.7.2`, `Win32`, `JavaScript`, `Manifest V3`, `Ollama`, `Gemini API`, `GitHub Actions`.
+
 ### 🧠 AI, RAG & Agent Workflows
 - **MCP & Tool Use:** Building Model Context Protocol servers that connect LLMs directly to real-world web data and APIs.
 - **RAG Architectures:** Designing retrieval pipelines with **Pinecone / ChromaDB** to ground LLMs in private knowledge bases.
@@ -51,7 +58,6 @@ Open to internships, junior software/AI engineering roles, and freelance project
 - 🏠 **Remote / Hybrid:** Fully equipped for distributed team environments
 - 🛠️ **Freelance:** Full-Stack Web Apps, Custom Web Scrapers, Data Automation, AI/MCP Integrations, and IT Troubleshooting
 
-**Work Eligibility:** Valid Iqama | Eligible for **Ajeer Permit** (Dependent Visa)
 
 ---
 
@@ -63,5 +69,4 @@ Open to internships, junior software/AI engineering roles, and freelance project
 ---
 
 ### 🌐 Connect with Me
-- **Email:** vwelxv@gmail.com
-- **Live Projects:** [xreader-app.pages.dev](https://xreader-app.pages.dev) · [noon-scraper.pages.dev](https://noon-scraper.pages.dev) · [council-lab.pages.dev](https://council-lab.pages.dev)
+- **Projects:** [X Reader](https://xreader-app.pages.dev) · [Noon Scraper](https://noon-scraper.pages.dev) · [Council Lab](https://council-lab.pages.dev) · [AI Life Coach](https://github.com/WeLx1337/ai-life-coach)
