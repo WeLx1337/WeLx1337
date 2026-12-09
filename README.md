@@ -21,6 +21,13 @@ I'm a **Computer Science** student at the **Arab Open University (AOU)** in Jedd
 - **Engineering:** Serverless **Cloudflare Pages Functions** with NDJSON streaming, a **Python CLI** & **Flask Web UI**, plus a built-in **MCP Server** (`search_noon_products`) so LLMs like Claude Desktop & LM Studio can search Noon products on demand.
 - **Stack:** `Python`, `Cloudflare Pages Functions`, `JavaScript`, `Flask`, `MCP (Model Context Protocol)`, `curl-cffi`, `BeautifulSoup4`.
 
+#### 🧠 [Council Lab](https://council-lab.pages.dev) · [Source Code](https://github.com/WeLx1337/council-lab)
+> *A bilingual multi-perspective AI decision and debate platform that stress-tests ideas, pricing, and career moves.*
+
+- **What it does:** Pits conflicting AI personas against a decision or idea, then produces a structured actionable brief, live debate, follow-ups, and arena comparison in English or Arabic.
+- **Engineering:** Serverless **Cloudflare Pages Functions** with a secure Gemini proxy, optional Google Search grounding, browser-language detection, device-aware local **WebLLM** model selection, and free trial/session handling without requiring a login.
+- **Stack:** `JavaScript ES Modules`, `Python`, `Cloudflare Pages & Functions`, `Gemini API`, `WebGPU / WebLLM`, `SQLite`, `Bilingual i18n (EN & AR)`.
+
 ---
 
 ### 🧠 AI, RAG & Agent Workflows
@@ -57,4 +64,4 @@ Open to internships, junior software/AI engineering roles, and freelance project
 
 ### 🌐 Connect with Me
 - **Email:** vwelxv@gmail.com
-- **Live Projects:** [xreader-app.pages.dev](https://xreader-app.pages.dev) · [noon-scraper.pages.dev](https://noon-scraper.pages.dev)
+- **Live Projects:** [xreader-app.pages.dev](https://xreader-app.pages.dev) · [noon-scraper.pages.dev](https://noon-scraper.pages.dev) · [council-lab.pages.dev](https://council-lab.pages.dev)
