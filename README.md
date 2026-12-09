@@ -1,47 +1,59 @@
-# Hi there, I'm Abdullah Salem 👋 
+# Hi there, I'm Abdullah Salem 👋
 
-### 🚀 Computer Science Student & AI Solutions Explorer
-I am a first-year **Computer Science** student at the **Arab Open University (AOU)** in Jeddah. I bridge the gap between backend engineering and Artificial Intelligence, focusing on **RAG (Retrieval-Augmented Generation)** and autonomous agent workflows.
+### 🚀 Computer Science Student · Full-Stack, Data & AI Builder
+I'm a **Computer Science** student at the **Arab Open University (AOU)** in Jeddah. I build and ship live web products, serverless edge backends, data extraction pipelines, and AI tool integrations—bridging practical software engineering with **RAG**, **MCP servers**, and autonomous agent workflows.
 
 ---
 
-### 🧠 AI & RAG Focus
-- **Vector Databases:** Exploring Pinecone / ChromaDB for efficient data retrieval.
-- **LLM Integration:** Building workflows with OpenAI API, Langchain, and local LLMs (Ollama/Llama).
-- **RAG Architectures:** Developing pipelines to give LLMs "context" from private document stores.
+### 📂 Featured Live Projects
+
+#### 📖 [X Reader](https://xreader-app.pages.dev) · [Source Code](https://github.com/WeLx1337/X.com-reader)
+> *Read X.com articles & full threads without the clutter — remembers where you stopped and turns any post into an audiobook.*
+
+- **What it does:** Extracts public X Articles and unrolls multi-post threads into one clean reading page (no X login needed), with Spotify-lyrics-style audiobook voice mode, daily trending discovery, and full **English & Arabic (RTL)** support with GeoIP detection.
+- **Engineering:** Custom **Sign in with X (OAuth 2.0 PKCE)** and `PBKDF2` auth from scratch, instant `localStorage` guest progress that auto-syncs to **Cloudflare D1**, CORS-safe image proxy, and a companion **Manifest V3 browser extension** (Firefox, Edge, Chrome).
+- **Stack:** `React 19`, `Vite`, `Cloudflare Pages & Workers`, `Cloudflare D1 (SQLite)`, `Node.js`, `Web Speech API`, `Manifest V3`.
+
+#### 🔍 [Noon Scraper](https://noon-scraper.pages.dev) · [Source Code](https://github.com/WeLx1337/noon-scraper)
+> *Fast, modular catalog scraper for Noon.com across KSA, UAE, and Egypt — with Web UI, CLI, CSV/JSON exports, and an AI MCP server.*
+
+- **What it does:** Queries Noon's structured catalog API with live multi-page streaming (~500 products/search) to extract prices, links, images, and Express status across Saudi Arabia, UAE, and Egypt.
+- **Engineering:** Serverless **Cloudflare Pages Functions** with NDJSON streaming, a **Python CLI** & **Flask Web UI**, plus a built-in **MCP Server** (`search_noon_products`) so LLMs like Claude Desktop & LM Studio can search Noon products on demand.
+- **Stack:** `Python`, `Cloudflare Pages Functions`, `JavaScript`, `Flask`, `MCP (Model Context Protocol)`, `curl-cffi`, `BeautifulSoup4`.
+
+---
+
+### 🧠 AI, RAG & Agent Workflows
+- **MCP & Tool Use:** Building Model Context Protocol servers that connect LLMs directly to real-world web data and APIs.
+- **RAG Architectures:** Designing retrieval pipelines with **Pinecone / ChromaDB** to ground LLMs in private knowledge bases.
+- **LLM Integration:** Working with OpenAI API, LangChain, Hugging Face, and local LLMs (**Ollama / Llama**).
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python (Advanced), JavaScript (ES6+), SQL
+- **Web & Edge:** React, Vite, Node.js, Flask, Cloudflare Pages / Workers & D1, SQLite, Browser Extensions (Manifest V3)
+- **AI & Data:** MCP Servers, LangChain, Hugging Face, Ollama, `curl-cffi`, BeautifulSoup, Selenium
+- **Environment:** Linux (Ubuntu), Git / GitHub, Docker
 
 ---
 
 ### 💼 Work Preferences & Availability
-I am currently looking for new opportunities and am open to the following work models:
+Open to internships, junior software/AI engineering roles, and freelance projects:
 - 📍 **On-site:** Jeddah, Saudi Arabia
-- 🏠 **Remote / Hybrid:** Fully equipped for distributed team environments.
-- 🛠️ **Freelance:** Specialized in custom Web Scrapers, Data Automation, and IT Troubleshooting.
+- 🏠 **Remote / Hybrid:** Fully equipped for distributed team environments
+- 🛠️ **Freelance:** Full-Stack Web Apps, Custom Web Scrapers, Data Automation, AI/MCP Integrations, and IT Troubleshooting
 
 **Work Eligibility:** Valid Iqama | Eligible for **Ajeer Permit** (Dependent Visa)
 
 ---
 
-### 🛠️ Tech Stack & Tools
-- **Languages:** Python (Advanced), SQL
-- **AI Frameworks:** LangChain, Hugging Face, Ollama
-- **Web Tools:** Flask, Selenium, BeautifulSoup, curl-cffi
-- **Environment:** Linux (Ubuntu), Git/GitHub, Docker
-
----
-
 ### 📊 GitHub Statistics
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=WeLx1337&show_icons=true&theme=tokyonight)
+![Abdullah's GitHub Stats](https://github-readme-stats.vercel.app/api?username=WeLx1337&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WeLx1337&layout=compact&theme=tokyonight)
-
----
-
-### 📂 Featured Projects
-#### 🤖 [Noon-Scraper](https://github.com/WeLx1337/noon-scraper)
-- **Concept:** Robust data extraction to fuel AI/Analytical models.
-- **Key Tech:** `BeautifulSoup4`, `curl-cffi`, `Flask`, `Python`.
 
 ---
 
 ### 🌐 Connect with Me
 - **Email:** vwelxv@gmail.com
+- **Live Projects:** [xreader-app.pages.dev](https://xreader-app.pages.dev) · [noon-scraper.pages.dev](https://noon-scraper.pages.dev)
