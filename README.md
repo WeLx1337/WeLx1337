@@ -49,9 +49,10 @@ Open to internships, junior software/AI engineering roles, and freelance project
 ---
 
 ### 📊 GitHub Statistics
-![Abdullah's GitHub Stats](https://github-readme-stats.vercel.app/api?username=WeLx1337&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WeLx1337&layout=compact&theme=tokyonight)
+![Abdullah's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WeLx1337&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WeLx1337&theme=tokyonight)
 
+![GitHub Streak](https://streak-stats.demolab.com/?user=WeLx1337&theme=tokyonight)
 ---
 
 ### 🌐 Connect with Me
