@@ -70,3 +70,4 @@ Open to internships, junior software/AI engineering roles, and freelance project
 
 ### 🌐 Connect with Me
 - **Projects:** [X Reader](https://xreader-app.pages.dev) · [Noon Scraper](https://noon-scraper.pages.dev) · [Council Lab](https://council-lab.pages.dev) · [AI Life Coach](https://github.com/WeLx1337/ai-life-coach)
+[**UpWork**](https://www.upwork.com/freelancers/~01aaed5e05c6aa7e87)
