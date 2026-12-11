@@ -73,3 +73,4 @@ Open to internships, junior software/AI engineering roles, and freelance project
 
 [**UpWork**](https://www.upwork.com/freelancers/~01aaed5e05c6aa7e87) | [**LinkedIn**](https://www.linkedin.com/in/abdullahomarsalem/)
 
+Email: vwelxv@gmail.com
